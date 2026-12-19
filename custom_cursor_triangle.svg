@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="triangle-fill" x1="0.86" y1="0.24" x2="0.2" y2="0.92">
+      <stop offset="0%" stop-color="#68E6FF"/>
+      <stop offset="48%" stop-color="#638BFF"/>
+      <stop offset="100%" stop-color="#B967F5"/>
+    </linearGradient>
+  </defs>
+  <!-- Edit these stop-color values to change the gradient. -->
+  <path d="M12 4 L59 32 L15 59 Z" fill="url(#triangle-fill)" stroke="#030408" stroke-width="1.7" stroke-linejoin="miter"/>
+</svg>
